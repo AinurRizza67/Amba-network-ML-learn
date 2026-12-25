@@ -1,0 +1,44 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+.wrangler/
+*.tsbuildinfo
+
+# Downloaded by "npm run vendor"
+public/pyodide/
+
+# Test output and logs
+test-output/
+coverage/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets: never publish these
+.env*
+!.env.example
+*recovery-code*
+*recovery_code*
+*credential*
+*.pem
+*.key
+*.p12
+id.json
+*keypair*.json
+
+# Local originals, a checked copy lives in public/donate
+/QR*.jpeg
+/QR*.jpg
+/QR*.png
+/read.py
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

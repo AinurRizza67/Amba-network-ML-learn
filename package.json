@@ -1,0 +1,56 @@
+{
+  "name": "neutronlab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "vendor": "node scripts/vendor-pyodide.mjs",
+    "dev": "npm run vendor && vite",
+    "build": "npm run vendor && node scripts/check-donate.mjs && tsc --noEmit && vite build && node scripts/integrity.mjs write",
+    "preview": "node scripts/serve-dist.mjs",
+    "test:content": "node scripts/check-content.mjs",
+    "test:torch": "py -3.12 scripts/compare_torch.py",
+    "test:e2e": "node scripts/e2e.mjs",
+    "test:security": "node scripts/pentest.mjs",
+    "test:chaos": "node scripts/chaos.mjs",
+    "donate:solana": "node scripts/check-donate.mjs solana",
+    "donate:qris": "node scripts/check-donate.mjs qris",
+    "verify:live": "node scripts/integrity.mjs verify",
+    "test": "npm run test:content && npm run build && npm run test:e2e && npm run test:security && npm run test:chaos"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.20.4",
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/lang-python": "^6.2.1",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/lint": "^6.9.8",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.5",
+    "@fontsource/chakra-petch": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/michroma": "^5.3.1",
+    "@lezer/highlight": "^1.2.5",
+    "codemirror": "^6.0.2",
+    "katex": "^0.19.1",
+    "pyodide": "^314.0.8",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

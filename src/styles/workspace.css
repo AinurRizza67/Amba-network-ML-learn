@@ -1,0 +1,400 @@
+.workspace {
+  display: grid;
+  grid-template:
+    'stage stage' minmax(0, 42fr)
+    'code task' minmax(0, 34fr)
+    'terminal status' minmax(0, 26fr) / minmax(0, 1.7fr) minmax(19rem, 1fr);
+  height: calc(100dvh - var(--header));
+  min-height: 36rem;
+}
+
+.stage {
+  grid-area: stage;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.stage-head {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  padding: 0.25rem 1.25rem;
+}
+
+.stage-head h1 {
+  font-size: 1.625rem;
+}
+
+.stage-head .track-icon {
+  width: 2.25rem;
+}
+
+.stage-head [role='tablist'] {
+  display: flex;
+  margin-left: auto;
+}
+
+.stage-head [role='tab'] {
+  border-color: transparent;
+  border-radius: 0;
+  background: transparent;
+  color: var(--silver);
+}
+
+.stage-head [role='tab']:hover {
+  color: var(--white);
+}
+
+.stage-head [role='tab'][aria-selected='true'] {
+  box-shadow: inset 0 -2px var(--white);
+  color: var(--white);
+}
+
+.stage-panel,
+.stage-body,
+.stage-live {
+  flex: 1;
+  min-height: 0;
+}
+
+.stage-panel {
+  display: flex;
+}
+
+.stage-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(20rem, 1fr);
+}
+
+.stage-visual,
+.stage-live {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.scene {
+  display: block;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}
+
+.stage-body > .scene {
+  height: 100%;
+}
+
+.stage-live img {
+  flex: 1;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.stage-live p {
+  padding: 0 1.25rem 0.375rem;
+  color: var(--silver);
+  font-size: 0.875rem;
+}
+
+.stage-side {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 0;
+  padding: 0.5rem 1.25rem 0.75rem;
+  overflow-y: auto;
+}
+
+.stage-count {
+  color: var(--silver);
+  font-size: 0.875rem;
+}
+
+.stage-text {
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.stage-side > [aria-live]:not(.derivation) {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.formula {
+  padding-block: 0.25rem;
+  overflow: auto hidden;
+  font-size: 1.0625rem;
+}
+
+.formula .katex-display {
+  margin: 0.25rem 0;
+}
+
+.player {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-block: 0.5rem 0.25rem;
+}
+
+.derivation {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.derivation li + li {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.derivation p {
+  color: var(--white);
+  font-size: 0.9375rem;
+}
+
+.stage-side > .primary {
+  align-self: start;
+  flex-shrink: 0;
+}
+
+.sliders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0;
+  padding: 0 1.25rem 0.5rem;
+  border: 0;
+}
+
+.sliders legend {
+  padding: 0;
+  color: var(--silver);
+  font-size: 0.875rem;
+}
+
+.sliders label {
+  flex: 1 1 9rem;
+  font-size: 0.875rem;
+}
+
+.sliders output {
+  color: var(--signal);
+  font-family: var(--mono);
+}
+
+.sliders input {
+  display: block;
+  width: 100%;
+  height: 1.5rem;
+  margin: 0;
+  accent-color: var(--neon);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  border-top: 1px solid var(--line);
+  background: #000000c7;
+}
+
+.code {
+  grid-area: code;
+}
+
+.task {
+  grid-area: task;
+}
+
+.terminal {
+  grid-area: terminal;
+}
+
+.status {
+  grid-area: status;
+}
+
+.task,
+.status {
+  border-left: 1px solid var(--line);
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.125rem 1.25rem;
+}
+
+.panel-head h2 {
+  margin-right: auto;
+  font: 600 1.0625rem/1.2 var(--body);
+}
+
+.panel-head button {
+  min-height: 2.25rem;
+}
+
+.panel-body {
+  display: grid;
+  gap: 0.625rem;
+  align-content: start;
+  min-height: 0;
+  padding: 0.125rem 1.25rem 1rem;
+  overflow-y: auto;
+  font-size: 0.9375rem;
+}
+
+.panel-body ol,
+.panel-body ul {
+  display: grid;
+  gap: 0.375rem;
+  padding-left: 1.25rem;
+}
+
+.panel-body .button {
+  justify-self: start;
+}
+
+.panel-body pre {
+  padding: 0.75rem;
+  border-radius: 2px;
+  background: #000000;
+}
+
+.panel-body .problems {
+  padding: 0;
+  list-style: none;
+}
+
+.problems strong {
+  color: var(--signal);
+}
+
+.checks li::marker {
+  content: '✕  ';
+  color: var(--signal);
+}
+
+.checks li[data-passed='true']::marker {
+  content: '✓  ';
+  color: var(--neon);
+}
+
+.editor {
+  flex: 1;
+  min-height: 0;
+}
+
+.terminal pre {
+  flex: 1;
+  min-height: 0;
+  padding: 0 1.25rem 0.75rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.engine {
+  color: var(--silver);
+  font-size: 0.875rem;
+}
+
+.engine[data-state='ready'] {
+  color: var(--sky);
+}
+
+.engine[data-state='failed'],
+.engine[data-state='running'],
+.engine[data-state='loading'] {
+  color: var(--signal);
+}
+
+.hints {
+  display: grid;
+  gap: 0.5rem;
+  justify-items: start;
+}
+
+.hints h3 {
+  font: 600 1.0625rem/1.2 var(--body);
+}
+
+.hints pre {
+  width: 100%;
+}
+
+@media (max-width: 60rem) {
+  .workspace {
+    display: block;
+    height: auto;
+  }
+
+  .stage-head {
+    flex-wrap: wrap;
+    padding-inline: 1rem;
+  }
+
+  .stage-head h1 {
+    order: -1;
+    width: 100%;
+  }
+
+  .stage-head [role='tablist'] {
+    width: 100%;
+    margin: 0;
+  }
+
+  .stage-head [role='tab'] {
+    flex: 1;
+    padding-inline: 0.25rem;
+  }
+
+  .stage-body {
+    display: block;
+  }
+
+  .stage-panel {
+    display: block;
+  }
+
+  .stage-body > .scene,
+  .stage-visual > .scene,
+  .stage-live > .scene {
+    height: 17rem;
+  }
+
+  .stage-live img {
+    width: 100%;
+  }
+
+  .stage-side {
+    padding-inline: 1rem;
+  }
+
+  .editor {
+    height: 22rem;
+  }
+
+  .terminal pre {
+    min-height: 9rem;
+    max-height: 20rem;
+  }
+
+  .task,
+  .status {
+    border-left: 0;
+  }
+
+  .panel-head,
+  .panel-body {
+    padding-inline: 1rem;
+  }
+}
