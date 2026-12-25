@@ -140,7 +140,7 @@ Progres hanya ada di browser itu. Menghapus data situs atau berganti perangkat a
 
 ## Donasi
 
-`donate.json` menyimpan alamat Solana dan gambar QRIS beserta SHA-256 masing-masing. Pemeriksaan terjadi dua kali: saat build dan saat halaman dibuka. Jika tidak cocok, alamatnya tidak ditampilkan. Batas perlindungannya dijelaskan di [SECURITY.md](SECURITY.md).
+`donate.json` menyimpan alamat Solana dan gambar QRIS beserta SHA-256 masing-masing. Pemeriksaan terjadi dua kali: saat build dan saat halaman dibuka. Jika tidak cocok, alamatnya tidak ditampilkan. Batas perlindungannya dijelaskan di [security-notes.md](docs/security-notes.md).
 
 ## Skrip
 

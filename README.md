@@ -139,7 +139,7 @@ Pastikan nama penerima yang muncul adalah **Amba Network, Konter** sebelum memba
 
 - [readprogram.md](readprogram.md) menjelaskan cara kerja kodenya, file demi file.
 - [Laporan Amba Network.pdf](docs/Laporan%20Amba%20Network.pdf) membahas isi folder, hosting, dan keamanan.
-- [SECURITY.md](SECURITY.md) memuat ancaman yang diperhitungkan dan cara menanganinya.
+- [security-notes.md](docs/security-notes.md) memuat ancaman yang diperhitungkan dan cara menanganinya.
 - [REFERENCES.md](REFERENCES.md) mencatat sumber belajar, font, model, dan lisensinya.
 
 ## Kontak
