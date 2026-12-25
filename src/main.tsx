@@ -5,6 +5,8 @@ import '@fontsource/ibm-plex-mono/latin-600.css';
 import '@fontsource/ibm-plex-sans/latin-400.css';
 import '@fontsource/ibm-plex-sans/latin-600.css';
 import '@fontsource/michroma/latin-400.css';
+import '@fontsource/tinos/latin-400.css';
+import '@fontsource/tinos/latin-700.css';
 import 'katex/dist/katex.min.css';
 import './styles/base.css';
 import './styles/pages.css';

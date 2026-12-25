@@ -23,6 +23,9 @@ interface TextStyle {
   readonly width?: number;
 }
 
+const NUMBER_FONT = '"Times New Roman", Tinos, serif';
+const NUMBER_SCALE = 1.2;
+
 export class Painter {
   readonly w: number;
   readonly h: number;
@@ -137,12 +140,13 @@ export class Painter {
   text(value: Label, x: number, y: number, style: TextStyle = {}): void {
     const c = this.context;
     const { color = palette.white, size = 14, align = 'center', mono, bold, width } = style;
-    const family = mono ? '"IBM Plex Mono", monospace' : '"IBM Plex Sans", sans-serif';
-    c.font = `${bold ? 600 : 400} ${size}px ${family}`;
+    let content = this.say(value);
+    const numeric = mono && /\d/.test(content);
+    const family = numeric ? NUMBER_FONT : mono ? '"IBM Plex Mono", monospace' : '"IBM Plex Sans", sans-serif';
+    c.font = `${bold ? 600 : 400} ${numeric ? size * NUMBER_SCALE : size}px ${family}`;
     c.fillStyle = color;
     c.textAlign = align;
     c.textBaseline = 'middle';
-    let content = this.say(value);
     if (width) {
       const full = content;
       while (content.length > 1 && c.measureText(content).width > width) {

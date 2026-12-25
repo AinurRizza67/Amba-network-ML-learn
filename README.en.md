@@ -13,7 +13,7 @@ Free, no login, right in your browser.
 
 </div>
 
-![Amba Network home page](docs/screenshots/home.jpg)
+![Amba Network home page](docs/screenshots/en/home.jpg)
 
 ## About
 
@@ -25,19 +25,23 @@ More lessons on artificial intelligence and robotics will be added over time.
 
 ## A look inside
 
-The screenshots show the Indonesian version. Every page is also available in English.
+Run the code, watch the line reach the lowest point, and your answer is checked right away.
 
-![Gradient descent lesson with its live visual](docs/screenshots/lesson-gradient.jpg)
+![Gradient descent lesson with its live visual](docs/screenshots/en/lesson-gradient.jpg)
 
 Each page sits inside the one you are on, and the camera flies into it.
 
-![Zoom from Home to the learning path](docs/screenshots/zoom.gif)
+![Zoom from Home to the learning path](docs/screenshots/en/zoom.gif)
 
 | Learning path | Quiz |
 |---|---|
-| ![Learning path](docs/screenshots/tracks.jpg) | ![Quiz](docs/screenshots/quiz.jpg) |
+| ![Learning path](docs/screenshots/en/tracks.jpg) | ![Quiz](docs/screenshots/en/quiz.jpg) |
 | **History** | **Neural network** |
-| ![History](docs/screenshots/history.jpg) | ![PyTorch layers lesson](docs/screenshots/lesson-layers.jpg) |
+| ![History](docs/screenshots/en/history.jpg) | ![PyTorch layers lesson](docs/screenshots/en/lesson-layers.jpg) |
+
+The colours change as you scroll Home: blue, sunset, then green. The last one stays with you on the other pages.
+
+![Home page in the green theme](docs/screenshots/en/home-toxin.jpg)
 
 ## What you learn
 

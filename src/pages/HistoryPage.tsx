@@ -76,9 +76,9 @@ export function HistoryPage() {
                     <th scope="row"><a href={`#/learn/${id}`}>{say(lesson.title)}</a></th>
                     <td>{say(track.title)}</td>
                     <td>{ui(record.done ? 'done' : 'started')}</td>
-                    <td>{quizScore(id, record.quiz)}</td>
-                    <td>{record.runs}</td>
-                    <td>{formatter.format(record.updated)}</td>
+                    <td className="number">{quizScore(id, record.quiz)}</td>
+                    <td className="number">{record.runs}</td>
+                    <td className="number">{formatter.format(record.updated)}</td>
                     <td>
                       <button
                         type="button"

@@ -33,7 +33,8 @@ All of these are open fonts under the SIL Open Font License 1.1.
 
 - [Chakra Petch](https://fontsource.org/fonts/chakra-petch), headings
 - [IBM Plex Sans](https://fontsource.org/fonts/ibm-plex-sans) and [IBM Plex Mono](https://fontsource.org/fonts/ibm-plex-mono), text and code
-- [Michroma](https://fontsource.org/fonts/michroma), logo and numbers
+- [Michroma](https://fontsource.org/fonts/michroma), logo and track numbers
+- [Tinos](https://fontsource.org/fonts/tinos), numeric values on devices without Times New Roman
 
 ## Models
 
