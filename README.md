@@ -5,7 +5,7 @@
   <img src="docs/logo/amba-light-background.png" alt="Amba Network" width="420">
 </picture>
 
-**Belajar machine learning sambil melihat modelnya bekerja.**
+**Belajar machine learning dari nol.**
 
 Gratis, tanpa login, langsung di browser.
 
